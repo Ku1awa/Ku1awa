@@ -19,5 +19,4 @@ Programuję w **Pythonie** i buduję swoje pierwsze projekty, żeby przełożyć
 
 ### 📫 Kontakt
 * **Email:** mikolajkujawa05@gmail.com
-<!--* **LinkedIn:** [Mój profil LinkedIn](https://linkedin.com/in/twoj-link)
--->
+<!--* **LinkedIn:**-->
