@@ -1,4 +1,4 @@
-# Cześć, tu [Twoje Imię]! 👋
+# Cześć, tu Mikołaj! 👋
 
 Programuję w **Pythonie** i buduję swoje pierwsze projekty, żeby przełożyć teorię na praktyczne rozwiązania. Skupiam się na pisaniu czystego, czytelnego kodu i systematycznym poszerzaniu portfolio.
 
